@@ -15,8 +15,8 @@ export default function Header() {
     }, []);
 
     return (
-        <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4 text-white sm:px-8">
-            <div className={`mx-auto flex max-w-[90rem] items-center justify-between rounded-full px-5 py-3 transition-colors duration-300 sm:px-7 ${scrolled ? "border border-white/10 bg-black/90 shadow-lg shadow-black/20 backdrop-blur-xl" : "bg-black/55 backdrop-blur-md"}`}>
+        <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4 text-foreground sm:px-8">
+            <div className={`mx-auto flex max-w-[90rem] items-center justify-between rounded-full px-5 py-3 transition-colors duration-300 sm:px-7 ${scrolled ? "bg-chrome-scrolled/95 shadow-sm shadow-black/10 backdrop-blur-xl" : "bg-chrome/55 backdrop-blur-md"}`}>
                 <Link href="/" className="text-lg font-semibold tracking-tight sm:text-xl">
                     Aisha<span className="text-primary">.</span>
                 </Link>

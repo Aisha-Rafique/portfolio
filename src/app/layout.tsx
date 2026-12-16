@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { monumentGrotesk } from "@/fonts";
 import Header from "@/components/Header";
+import ThemeToggle from "@/components/ThemeToggle";
 
 export const metadata: Metadata = {
   title: "Aisha's Portfolio",
@@ -12,10 +13,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
+      data-theme="dark"
       className={`${monumentGrotesk.variable} h-full antialiased scroll-smooth`}
     >
       <body className="min-h-full flex flex-col">
       <Header />
+        {/* <ThemeToggle /> */}
         {children}
       </body>
     </html>

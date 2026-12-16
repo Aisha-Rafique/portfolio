@@ -42,7 +42,7 @@ export default function Hero() {
       <div ref={heroRef} className="relative h-[200svh]">
 
         {/* Pinned hero */}
-        <section className="sticky top-0 z-0 isolate flex h-svh w-full items-center justify-center overflow-hidden bg-black text-center">
+        <section className="sticky top-0 z-0 isolate flex h-svh w-full items-center justify-center overflow-hidden bg-background text-center text-foreground transition-colors duration-300">
 
           {/* Stationary profile image */}
           <div
@@ -55,53 +55,49 @@ export default function Hero() {
               fill
               priority
               sizes="40vw"
-              className="origin-top scale-150 object-cover object-top grayscale brightness-75"
+              className="hero-image origin-top scale-150 object-cover object-top"
             />
 
             {/* Dark overlay */}
-            <div className="absolute inset-0 bg-black/40" />
+            <div className="hero-image-mask absolute inset-0" />
 
             {/* Black transition panels */}
             <motion.div
-              className="absolute inset-x-0 top-0 bg-black"
+              className="absolute inset-x-0 top-0 bg-background"
               style={{ height: coverExtent }}
             />
 
             <motion.div
-              className="absolute inset-x-0 bottom-0 bg-black"
+              className="absolute inset-x-0 bottom-0 bg-background"
               style={{ height: coverExtent }}
             />
 
             <motion.div
-              className="absolute inset-y-0 left-0 bg-black"
+              className="absolute inset-y-0 left-0 bg-background"
               style={{ width: coverExtent }}
             />
 
             <motion.div
-              className="absolute inset-y-0 right-0 bg-black"
+              className="absolute inset-y-0 right-0 bg-background"
               style={{ width: coverExtent }}
             />
           </div>
 
           {/* Hero text */}
           <motion.div
-            className="relative z-10 mx-auto w-full max-w-[90rem] px-6 text-left text-white sm:px-10 lg:px-16"
-            style={{
-              y: textY,
-              opacity: textOpacity,
-              textShadow: "0 2px 8px rgba(0, 0, 0, 0.95), 0 4px 28px rgba(0, 0, 0, 0.8)",
-            }}
+            className="hero-copy relative z-10 mx-auto w-full max-w-[90rem] px-6 text-left text-foreground sm:px-10 lg:px-16"
+            style={{ y: textY, opacity: textOpacity }}
           >
-            <p className="mb-4 flex items-center gap-3 text-sm font-medium uppercase tracking-[0.3em] text-white/75 sm:mb-6 sm:text-base">
+            <p className="mb-4 flex items-center gap-3 text-sm font-medium uppercase tracking-[0.3em] text-foreground/75 sm:mb-6 sm:text-base">
               <span className="h-px w-8 bg-primary sm:w-12" aria-hidden="true" />
               Hello, I&apos;m
             </p>
             <h1 className="text-[clamp(5rem,15vw,13rem)] font-medium leading-[0.78] tracking-[-0.08em]">
               Aisha<span className="text-primary">!</span>
             </h1>
-            <p className="mt-8 max-w-4xl text-[clamp(1.35rem,3.2vw,3.25rem)] font-medium leading-[1.08] tracking-tight">
+            <p className="hero-tagline mt-8 max-w-4xl text-[clamp(1.35rem,3.2vw,3.25rem)] font-medium leading-[1.08] tracking-tight">
               Front-end developer <span className="text-primary">&amp;</span> designer
-              <span className="mt-2 block text-white/70">based in Germany</span>
+              <span className="mt-2 block text-foreground/70">based in Germany</span>
             </p>
             <Link
               href="/about"
@@ -117,7 +113,7 @@ export default function Hero() {
 
       {/* Experience overlaps the pinned hero */}
       <motion.div
-        className="relative z-20 -mt-[100svh] bg-black text-white"
+        className="relative z-20 -mt-[100svh] bg-background text-foreground transition-colors duration-300"
         style={{ y: experienceY }}
       >
         <Experience />

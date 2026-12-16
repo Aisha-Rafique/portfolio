@@ -35,19 +35,19 @@ export default function Experience() {
         offset: ["start start", "end end"],
     })
     return (
-        <div ref={ref} className="relative h-[300vh]">
-            <motion.div className="sticky top-0 flex h-[85vh] flex-col justify-center">
+        <div ref={ref} className="experience-section relative h-[300vh]">
+            <motion.div className="sticky top-0 flex h-[85vh] flex-col justify-center pt-16">
                 <div className="mx-auto w-[calc(100vw-2rem)] sm:w-[min(60vw,56rem)]">
                     <div className="mb-10 text-center sm:mb-14">
                         <p className="mb-3 text-xs font-medium uppercase tracking-[0.3em] text-primary sm:text-sm">
                             Experience
                         </p>
-                        <h2 className="text-4xl font-medium tracking-[-0.06em] text-white sm:text-6xl">
+                        <h2 className="text-3xl font-normal tracking-[-0.05em] text-foreground/90 sm:text-5xl">
                             Worked as<span className="text-primary">.</span>
                         </h2>
                     </div>
 
-                    <ol className="relative space-y-9 pl-8 before:absolute before:bottom-2 before:left-[5px] before:top-2 before:w-px before:bg-gradient-to-b before:from-primary before:via-white/25 before:to-primary before:content-[''] sm:space-y-10">
+                    <ol className="relative space-y-9 pl-8 before:absolute before:bottom-2 before:left-[5px] before:top-2 before:w-px before:bg-gradient-to-b before:from-primary before:via-foreground/25 before:to-primary before:content-[''] sm:space-y-10">
                         {experiences.map((experience, index) => (
                             <ExperienceItem
                                 key={experience.company}

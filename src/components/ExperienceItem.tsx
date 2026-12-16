@@ -29,14 +29,14 @@ export default function ExperienceItem({ experience, index, total, progress, }: 
         >
             <motion.span
                 aria-hidden="true"
-                className="absolute -left-8 top-1 size-3 rounded-full border-2 border-primary bg-black shadow-[0_0_14px_rgba(0,128,128,0.65)]"
+                className="experience-marker absolute -left-8 top-1 size-3 rounded-full border-2 border-primary bg-background shadow-[0_0_14px_rgba(0,128,128,0.35)]"
                 style={{ scale: dotScale }}
             />
-            <h3 className="designation text-lg tracking-tight sm:text-xl">
+            <h3 className="designation text-base tracking-tight sm:text-lg">
                 {experience.designation}
             </h3>
             <div className="flex items-baseline justify-between gap-4">
-                <h4 className="company-name text-base font-medium sm:text-lg">{experience.company}</h4>
+                <h4 className="company-name text-sm font-medium sm:text-base">{experience.company}</h4>
                 <span className="timeline shrink-0 text-right">{experience.timeline}</span>
             </div>
         </motion.li>
